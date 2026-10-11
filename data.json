@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-10-09",
-  "generato": "2026-10-09 11:14",
+  "aggiornato": "Radar Monitoraggio",
+  "generato": "2026-10-11 10:26",
   "soggetti": [
     "Music Adventure",
     "MDNT S.R.L.",
@@ -14,7 +14,7 @@
       "link": "https://www.pugliasounds.it/news/puglia-sounds-export-fiere-convention-2026-2027/",
       "scadenza_testo": "ESNS Groningen 2026-10-15 (7 giorni); MENT Lubiana 2026-10-29 (21 giorni); Babel Music XP 2026-11-12 (35 giorni); fiere fuori Allegato A entro tre settimane dall'inizio della fiera, per fiere dal 2026-09-01 al 2027-03-31",
       "prossima": "2026-10-15",
-      "giorni": 6,
+      "giorni": 4,
       "date": [
         "2026-10-15",
         "2026-10-29",
@@ -49,7 +49,7 @@
       "link": "https://www.conibambini.org/bandi-e-iniziative/bando-note-di-comunita-esperienze-musicali-di-quartiere/",
       "scadenza_testo": "2026-10-16 ore 13:00 — 8 giorni",
       "prossima": "2026-10-16",
-      "giorni": 7,
+      "giorni": 5,
       "date": [
         "2026-10-16"
       ],
@@ -82,7 +82,7 @@
       "link": "https://www.ba.camcom.it/info/bando-voucher-internazionalizzazione-anno-2026",
       "scadenza_testo": "2026-10-16 ore 13:00: 7 giorni (domande aperte dal 2026-09-07)",
       "prossima": "2026-10-16",
-      "giorni": 7,
+      "giorni": 5,
       "date": [
         "2026-10-16"
       ],
@@ -115,7 +115,7 @@
       "link": "https://www.comune.bari.it/-/divulgazione-pop-2026",
       "scadenza_testo": "2026-10-21 ore 23:59, termine perentorio: 12 giorni",
       "prossima": "2026-10-21",
-      "giorni": 12,
+      "giorni": 10,
       "date": [
         "2026-10-21"
       ],
@@ -143,12 +143,45 @@
       "prima_vista": "2026-10-09"
     },
     {
+      "titolo": "Comune di Bari, Municipio 3 — «Note di luce: dal gospel al presepe» 2026",
+      "ente": "Comune di Bari, Municipio 3",
+      "link": "https://www.comune.bari.it/-/note-di-luce-dal-gospel-al-presepe-2026",
+      "scadenza_testo": "2026-10-22 ore 12:00: 11 giorni dal 2026-10-11",
+      "prossima": "2026-10-22",
+      "giorni": 11,
+      "date": [
+        "2026-10-22"
+      ],
+      "apertura": false,
+      "contributo": "Fino a 18.700 euro, entro l'80% del disavanzo del progetto",
+      "beneficiari": "Soggetti iscritti all'Albo degli operatori della cultura e dello spettacolo del Comune di Bari; ammessi RTI e operatori economici, con capofila iscritta all'Albo",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "ATECO 90.39.09 (arti performative) e attività dal 2018 sono coerenti, ma l'iscrizione all'Albo comunale non è verificata e conta il vincolo di un solo contributo comunale l'anno (vedi Divulgazione Pop)."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🔴",
+          "motivo": "L'avviso chiede attività prevalente in cultura e spettacolo dimostrata con l'ATECO; MDNT ha ATECO 62.20.10 (consulenza informatica)."
+        },
+        "Ground Club": {
+          "semaforo": "🟡",
+          "motivo": "Associazione culturale di Bari, ma l'iscrizione all'Albo non è verificata; costituita il 2026-02-02, prende il punteggio minimo per anzianità."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Deve essere iscritta all'Albo e avere un ATECO culturale entro il 2026-10-22: per un'impresa nuova è improbabile."
+        }
+      },
+      "prima_vista": "2026-10-11"
+    },
+    {
       "titolo": "Ground — La citta in comune, bozza ACA",
       "ente": "Consiglio regionale della Puglia",
       "link": "https://www.consiglio.puglia.it/-/cittadinanza-attiva-pubblicato-il-nuovo-bando-aca-avviso-consiglio-aperto-2026-%C2%A0",
       "scadenza_testo": "2026-10-30: 21 giorni; l'istanza va inviata almeno 5 giorni prima dell'iniziativa; sportello fino a esaurimento delle risorse",
       "prossima": "2026-10-30",
-      "giorni": 21,
+      "giorni": 19,
       "date": [
         "2026-10-30"
       ],
@@ -181,7 +214,7 @@
       "link": "https://www.galseb.it/bandi-pubblici/bando-start-up-per-lavvio-di-nuove-imprese",
       "scadenza_testo": "Dal 2026-10-01 al 2026-11-10 ore 23:59: 33 giorni",
       "prossima": "2026-11-10",
-      "giorni": 32,
+      "giorni": 30,
       "date": [
         "2026-11-10"
       ],
@@ -214,7 +247,7 @@
       "link": "https://galterredimurgia.it/2020/bando-start-up/",
       "scadenza_testo": "Dal 2026-10-01 al 2026-11-10 ore 23:59: 33 giorni",
       "prossima": "2026-11-10",
-      "giorni": 32,
+      "giorni": 30,
       "date": [
         "2026-11-10"
       ],
@@ -247,7 +280,7 @@
       "link": "https://www.ba.camcom.it/info/bando-adeguati-assetti-organizzativi-2026",
       "scadenza_testo": "Dal 2026-10-13 ore 10:00 al 2026-11-13 ore 13:00: 36 giorni",
       "prossima": "2026-11-13",
-      "giorni": 35,
+      "giorni": 33,
       "date": [
         "2026-11-13"
       ],
@@ -280,7 +313,7 @@
       "link": "https://galattica.regione.puglia.it/opportunita/misure-regionali/go-generazione-in-orbita",
       "scadenza_testo": "Dal 2026-10-12 al 2026-11-13: 36 giorni",
       "prossima": "2026-11-13",
-      "giorni": 35,
+      "giorni": 33,
       "date": [
         "2026-11-13"
       ],
@@ -313,7 +346,7 @@
       "link": "https://www.unioncamere.gov.it/focus/bandi-2026-marchi-disegni-e-brevetti-fissate-le-date-di-presentazione-delle-domande-laccesso-agli-incentivi",
       "scadenza_testo": "In apertura: Brevetti+ dal 2026-11-25; Marchi+ dal 2026-12-03; Disegni+ dal 2026-12-17. Tutti a sportello; chiusura non indicata",
       "prossima": "2026-11-25",
-      "giorni": 47,
+      "giorni": 45,
       "date": [
         "2026-11-25",
         "2026-12-03",
@@ -348,7 +381,7 @@
       "link": "https://www.ba.camcom.it/info/bando-voucher-turismo-anno-2026",
       "scadenza_testo": "2026-11-27: 49 giorni (domande aperte dal 2026-09-18; ora di chiusura non letta)",
       "prossima": "2026-11-27",
-      "giorni": 49,
+      "giorni": 47,
       "date": [
         "2026-11-27"
       ],
@@ -381,7 +414,7 @@
       "link": "https://www.euipo.europa.eu/en/sme-corner/sme-fund/2026",
       "scadenza_testo": "2026-12-04: 56 giorni (aperto dal 2026-02-02; valutazione in ordine cronologico)",
       "prossima": "2026-12-04",
-      "giorni": 56,
+      "giorni": 54,
       "date": [
         "2026-12-04"
       ],
@@ -414,7 +447,7 @@
       "link": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
       "scadenza_testo": "2026-12-10: 63 giorni. Può essere anticipata se le risorse si esauriscono",
       "prossima": "2026-12-10",
-      "giorni": 62,
+      "giorni": 60,
       "date": [
         "2026-12-10"
       ],
@@ -447,7 +480,7 @@
       "link": "https://www.regione.puglia.it/web/cai/-/contributi-per-il-calendario-fieristico-2027-apertura-termini-presentazione-domande",
       "scadenza_testo": "Dal 2026-09-28 al 2026-12-15 ore 17:00: 68 giorni. Le fiere non ancora nel calendario vanno iscritte almeno 15 giorni prima",
       "prossima": "2026-12-15",
-      "giorni": 67,
+      "giorni": 65,
       "date": [
         "2026-12-15"
       ],
@@ -480,7 +513,7 @@
       "link": "https://www.regione.puglia.it/web/agricoltura/-/avviso-pubblico-lettera-c.2-art.-3-concessione-di-contributi-per-sagre-fiere-e-manifestazioni-iii-quadrimestre-2026",
       "scadenza_testo": "Sportello fino al 2026-12-20 ore 23:59 o all'esaurimento dei fondi; domanda almeno 10 giorni lavorativi prima dell'evento; eventi dal 2026-09-01 al 2026-12-31",
       "prossima": "2026-12-20",
-      "giorni": 72,
+      "giorni": 70,
       "date": [
         "2026-12-20"
       ],
@@ -513,7 +546,7 @@
       "link": "https://www.sistema.puglia.it/SistemaPuglia/trasformazioni",
       "scadenza_testo": "Sportello dal 2024-07-10, aperto fino all'esaurimento delle risorse e comunque non oltre il 2026-12-31: 84 giorni. Risorse residue non verificate",
       "prossima": "2026-12-31",
-      "giorni": 83,
+      "giorni": 81,
       "date": [
         "2026-12-31"
       ],
@@ -546,7 +579,7 @@
       "link": "https://www.sistema.puglia.it/SistemaPuglia/reti",
       "scadenza_testo": "Sportello aperto fino all'esaurimento delle risorse e comunque non oltre il 2026-12-31 ore 14:00: 84 giorni",
       "prossima": "2026-12-31",
-      "giorni": 83,
+      "giorni": 81,
       "date": [
         "2026-12-31"
       ],
@@ -579,7 +612,7 @@
       "link": "https://www.getit.fsvgda.it/get-it/",
       "scadenza_testo": "2027-01-10 ore 23:59: 93 giorni (seconda finestra, aperta dal 2026-07-01)",
       "prossima": "2027-01-10",
-      "giorni": 93,
+      "giorni": 91,
       "date": [
         "2027-01-10"
       ],
@@ -902,5 +935,5 @@
     "Ancora aperti dal 2026-10-08:",
     "Testo rivolto a un'IA: nessuno rilevato nelle pagine lette oggi."
   ],
-  "visti_totali": 125
+  "visti_totali": 130
 }
