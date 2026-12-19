@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-11-17",
-  "generato": "2026-11-17 11:00",
+  "aggiornato": "2026-12-19",
+  "generato": "2026-12-19 10:33",
   "soggetti": [
     "Music Adventure",
     "MDNT S.R.L.",
@@ -9,447 +9,12 @@
   ],
   "bandi": [
     {
-      "titolo": "Comune di Bari, Municipio 1 — «Il Presepe Vivente a San Francesco» 2026",
-      "ente": "Comune di Bari, Municipio 1",
-      "link": "https://www.comune.bari.it/-/2026-presepe-san-francesco",
-      "scadenza_testo": "2026-11-20 ore 23:59: 7 giorni dal 2026-11-13",
-      "prossima": "2026-11-20",
-      "giorni": 3,
-      "date": [
-        "2026-11-20"
-      ],
-      "apertura": false,
-      "contributo": "Fino a 10.000 euro omnicomprensivi, entro l'80% del disavanzo del progetto",
-      "beneficiari": "Soggetti culturali dell'art. 6 del regolamento comunale n. 92/2016 iscritti all'Albo degli operatori culturali e di spettacolo del Comune di Bari",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "Organizza spettacoli ed eventi (ATECO 90.39.09), ma l'iscrizione all'Albo comunale non è verificata e vale il limite di un solo contributo comunale l'anno."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🔴",
-          "motivo": "Serve un soggetto culturale iscritto all'Albo; MDNT ha ATECO 62.20.10 (consulenza informatica)."
-        },
-        "Ground Club": {
-          "semaforo": "🟡",
-          "motivo": "Associazione culturale di Bari; iscrizione all'Albo non verificata."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🔴",
-          "motivo": "Iscrizione all'Albo entro il 2026-11-20 non realistica per un'impresa da costituire."
-        }
-      },
-      "prima_vista": "2026-11-13"
-    },
-    {
-      "titolo": "Marchi+, Disegni+, Brevetti+ 2026 (MIMIT / Unioncamere / Invitalia)",
-      "ente": "Unioncamere / MIMIT",
-      "link": "https://www.unioncamere.gov.it/focus/bandi-2026-marchi-disegni-e-brevetti-fissate-le-date-di-presentazione-delle-domande-laccesso-agli-incentivi",
-      "scadenza_testo": "In apertura: Brevetti+ dal 2026-11-25; Marchi+ dal 2026-12-03; Disegni+ dal 2026-12-17. Tutti a sportello; chiusura non indicata",
-      "prossima": "2026-11-25",
-      "giorni": 8,
-      "date": [
-        "2026-11-25",
-        "2026-12-03",
-        "2026-12-17"
-      ],
-      "apertura": true,
-      "contributo": "In conto capitale o a fondo perduto; dotazioni 2 (Marchi+), 10 (Disegni+) e 20 milioni (Brevetti+); percentuali e massimali non indicati",
-      "beneficiari": "Micro, piccole e medie imprese con sede in Italia",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "PMI; Marchi+ utile per tutelare all'estero il marchio Panorama. Stato del marchio non verificato."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🟡",
-          "motivo": "PMI; utile solo se ha marchi o software da tutelare (non documentato)."
-        },
-        "Ground Club": {
-          "semaforo": "🔴",
-          "motivo": "Riservato alle imprese."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🟡",
-          "motivo": "Dopo la costituzione, se ha un marchio da registrare."
-        }
-      },
-      "prima_vista": "2026-10-08"
-    },
-    {
-      "titolo": "CCIAA Bari — Bando Voucher Turismo 2026",
-      "ente": "CCIAA Bari",
-      "link": "https://www.ba.camcom.it/info/bando-voucher-turismo-anno-2026",
-      "scadenza_testo": "2026-11-27: 49 giorni (domande aperte dal 2026-09-18; ora di chiusura non letta)",
-      "prossima": "2026-11-27",
-      "giorni": 10,
-      "date": [
-        "2026-11-27"
-      ],
-      "apertura": false,
-      "contributo": "70% a fondo perduto, massimo 7.000 euro; premialità per rating di legalità e parità di genere",
-      "beneficiari": "MPMI turistiche e della gestione di beni e servizi culturali, con attività primaria o prevalente in visura in uno dei codici ATECO 2025: 55, 56, 79, 59.14, 77.1, 77.21, 82.3, 90.31, 91.2, 91.4, 93.21, 93.29.1, 93.29.2, 93.29.9, 96.23, 96.99.93; sede dell'attività nella circoscrizione della CCIAA di Bari",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🔴",
-          "motivo": "ATECO prevalente 90.39.09, non in elenco; 93.29.10 e 82.30.0 risultano solo come codici secondari o di unità locali leccesi. Se il codice primario indicato in visura fosse diverso andrebbe rivalutato (non documentato)."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🔴",
-          "motivo": "ATECO 62.20.10 (consulenza informatica), non in elenco. Possibile ruolo come fornitore di servizi digitali per imprese beneficiarie."
-        },
-        "Ground Club": {
-          "semaforo": "🔴",
-          "motivo": "Escluse le associazioni non iscritte al Registro Imprese."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🟡",
-          "motivo": "Solo se già iscritta nella circoscrizione con ATECO primario in elenco (es. 82.3 convegni e fiere, 93.29.9 intrattenimento, 96.99.93 feste e cerimonie)."
-        }
-      },
-      "prima_vista": "2026-10-09"
-    },
-    {
-      "titolo": "GAL Terre di Murgia — Start-up e investimenti extra-agricoli (SRE04-SRD14)",
-      "ente": "GAL Terre di Murgia",
-      "link": "https://galterredimurgia.it/2020/bando-start-up/",
-      "scadenza_testo": "Dal 2026-10-01 al 2026-11-30 ore 23:59 (proroga pubblicata il 2026-11-05; termine originario 2026-11-10): 17 giorni dal 2026-11-13",
-      "prossima": "2026-11-30",
-      "giorni": 13,
-      "date": [
-        "2026-11-30"
-      ],
-      "apertura": false,
-      "contributo": "Dotazione 2.205.000 euro (SRE04 490.000; SRD14 1.715.000). Contributo per progetto non indicato nella pagina",
-      "beneficiari": "Micro e piccole imprese non agricole, nuove o già esistenti, che avviano un'attività extra-agricola mai esercitata prima",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "Sono ammesse anche imprese esistenti, ma la nuova attività deve essere mai esercitata prima e svolgersi in uno dei sei comuni; ATECO da verificare."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🟡",
-          "motivo": "Stessa condizione: un'attività nuova e mai esercitata, nei comuni del GAL."
-        },
-        "Ground Club": {
-          "semaforo": "🔴",
-          "motivo": "Ammesse solo micro e piccole imprese."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🟡",
-          "motivo": "Profilo coerente se l'attività ha sede in uno dei sei comuni; ATECO e requisiti da verificare."
-        }
-      },
-      "prima_vista": "2026-10-08"
-    },
-    {
-      "titolo": "GAL Sud Est Barese — Investimenti produttivi extra-agricoli (SRD14)",
-      "ente": "GAL Sud Est Barese",
-      "link": "https://www.galseb.it/bandi-pubblici/bando-investimenti-produttivi-per-lampliamento-aziendale",
-      "scadenza_testo": "Domande dal 2026-11-30 al 2027-01-29 ore 23:59: apertura tra 17 giorni",
-      "prossima": "2026-11-30",
-      "giorni": 13,
-      "date": [
-        "2026-11-30",
-        "2027-01-29"
-      ],
-      "apertura": true,
-      "contributo": "Non indicato nella pagina (bando PDF non letto)",
-      "beneficiari": "Micro e piccole imprese non agricole esistenti",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "Sede a Palo del Colle e unità locali in provincia di Lecce, fuori dal GAL: servirebbe un'attività nei nove comuni; ATECO ammessi da verificare."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🟡",
-          "motivo": "Sede a Triggiano, fuori dal GAL; stessa condizione."
-        },
-        "Ground Club": {
-          "semaforo": "🔴",
-          "motivo": "Ammesse solo micro e piccole imprese."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🔴",
-          "motivo": "Il bando è per imprese già esistenti; per le nuove c'è gal-seb-start-up-2026."
-        }
-      },
-      "prima_vista": "2026-11-13"
-    },
-    {
-      "titolo": "ICE — collettiva italiana all'ILMC 2027 (Londra)",
-      "ente": "Agenzia ICE (via Puglia Sounds)",
-      "link": "https://www.ice.it/it/area-clienti/eventi/dettaglio-evento/2026/@@/329",
-      "scadenza_testo": "2026-11-30: 17 giorni dal 2026-11-13; domande accolte in ordine cronologico fino a esaurimento",
-      "prossima": "2026-11-30",
-      "giorni": 13,
-      "date": [
-        "2026-11-30"
-      ],
-      "apertura": false,
-      "contributo": "Quota di adesione 200 euro più IVA per azienda: badge, ILMC Networking Scheme, spazio ICE; viaggio, alloggio e assicurazione a carico dell'azienda",
-      "beneficiari": "Aziende italiane della musica dal vivo; escluse le aziende morose verso ICE",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟢",
-          "motivo": "Impresa italiana che organizza eventi e spettacoli dal vivo; nessun requisito noto la esclude."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🔴",
-          "motivo": "Non opera nella musica dal vivo (ATECO informatico)."
-        },
-        "Ground Club": {
-          "semaforo": "🟡",
-          "motivo": "Rivolto ad aziende: da verificare se un'associazione è ammessa."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🟡",
-          "motivo": "Possibile solo se già costituita e attiva nel live entro il 2026-11-30."
-        }
-      },
-      "prima_vista": "2026-11-13"
-    },
-    {
-      "titolo": "SME Fund 2026 — EUIPO",
-      "ente": "EUIPO",
-      "link": "https://www.euipo.europa.eu/en/sme-corner/sme-fund/2026",
-      "scadenza_testo": "2026-12-04: 56 giorni (aperto dal 2026-02-02; valutazione in ordine cronologico)",
-      "prossima": "2026-12-04",
-      "giorni": 17,
-      "date": [
-        "2026-12-04"
-      ],
-      "apertura": false,
-      "contributo": "Voucher a rimborso: fino al 75% per alcune domande di tutela, fino al 90% per l'IP Scan; massimali non verificati",
-      "beneficiari": "PMI con sede nell'Unione europea o in Ucraina",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "PMI italiana: rientra. Serve un marchio da registrare o estendere (es. Panorama): non verificato."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🟡",
-          "motivo": "PMI italiana: rientra. Serve un marchio o un progetto di tutela: non verificato."
-        },
-        "Ground Club": {
-          "semaforo": "🟡",
-          "motivo": "La nozione UE di PMI richiede attività economica: non documentata per l'associazione."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🟡",
-          "motivo": "Rientra appena costituita come impresa; utile per registrare il marchio."
-        }
-      },
-      "prima_vista": "2026-10-09"
-    },
-    {
-      "titolo": "Comune di Bari, Municipio 2 — «San Nicola fuori le mura» 2026-2027",
-      "ente": "Comune di Bari, Municipio 2",
-      "link": "https://www.comune.bari.it/-/avviso-pubblico-contributo-progetto-sannicola-fuori-mura",
-      "scadenza_testo": "2026-12-04 ore 12:00: 21 giorni dal 2026-11-13",
-      "prossima": "2026-12-04",
-      "giorni": 17,
-      "date": [
-        "2026-12-04"
-      ],
-      "apertura": false,
-      "contributo": "Fino all'80% del disavanzo e non oltre 10.000 euro, erogato dopo la rendicontazione",
-      "beneficiari": "Soggetti dell'art. 6 del regolamento comunale n. 92/2016 iscritti all'Albo degli operatori culturali e di spettacolo",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "Profilo coerente con eventi itineranti, ma iscrizione all'Albo comunale non verificata e limite di un contributo comunale l'anno."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🔴",
-          "motivo": "Serve un soggetto culturale iscritto all'Albo; ATECO informatico."
-        },
-        "Ground Club": {
-          "semaforo": "🟡",
-          "motivo": "Associazione culturale di Bari; iscrizione all'Albo non verificata."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🔴",
-          "motivo": "Iscrizione all'Albo entro il 2026-12-04 non realistica."
-        }
-      },
-      "prima_vista": "2026-11-13"
-    },
-    {
-      "titolo": "GAL Nuovo Fior d'Olivi — Start-up non agricole (SRE04-SRD14)",
-      "ente": "GAL Nuovo Fior d'Olivi",
-      "link": "https://www.galnuovofiordolivi.it/sre04-srd14-pubblicato/",
-      "scadenza_testo": "2026-12-05: 22 giorni dal 2026-11-13 (apertura 2026-11-05). Abilitazione SIAN del tecnico entro il decimo giorno prima",
-      "prossima": "2026-12-05",
-      "giorni": 18,
-      "date": [
-        "2026-12-05"
-      ],
-      "apertura": false,
-      "contributo": "SRE04 premio forfettario fino a 22.500 euro; SRD14 50% su investimento da 60.000 a 90.000 euro (contributo da 30.000 a 45.000); domanda obbligatoria su entrambi",
-      "beneficiari": "Micro e piccole imprese non agricole, persone fisiche, aggregazioni; solo nuove imprese o imprese esistenti che attivano un nuovo ATECO di sezione e divisione diverse, mai esercitato",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "Sede legale a Palo del Colle, nel GAL; ammessa solo con un nuovo ATECO di divisione diversa da quelle già esercitate (90, 56, 77, 93, 82) e mai svolto. Dimensione (media 49 addetti 2025) da verificare rispetto al limite di piccola impresa."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🟡",
-          "motivo": "Sede a Triggiano, fuori dal GAL: servirebbe un'unità locale nei sette comuni e un nuovo ATECO ammesso."
-        },
-        "Ground Club": {
-          "semaforo": "🔴",
-          "motivo": "L'avviso ammette imprese e persone fisiche, non associazioni."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🟡",
-          "motivo": "Profilo più adatto: nuova impresa in uno dei sette comuni, con premialità per under 41 e donne; requisiti personali e ATECO da verificare."
-        }
-      },
-      "prima_vista": "2026-11-13"
-    },
-    {
-      "titolo": "GAL Sud Est Barese — Start-up e investimenti extra-agricoli (SRE04-SRD14)",
-      "ente": "GAL Sud Est Barese",
-      "link": "https://www.galseb.it/bandi-pubblici/bando-start-up-per-lavvio-di-nuove-imprese",
-      "scadenza_testo": "Dal 2026-10-01 al 2026-12-10 ore 23:59 (prorogata dal CdA del GAL il 2026-11-06; termine originario 2026-11-10): 27 giorni dal 2026-11-13",
-      "prossima": "2026-12-10",
-      "giorni": 23,
-      "date": [
-        "2026-12-10"
-      ],
-      "apertura": false,
-      "contributo": "Dotazione 1.200.000 euro (SRE04 450.000; SRD14 750.000). Contributo per progetto non indicato nella pagina",
-      "beneficiari": "Persone fisiche, aggregazioni di persone fisiche, micro e piccole imprese che avviano nuove attività",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "Sede legale a Palo del Colle, fuori dall'area del GAL. Servirebbe una nuova attività in uno dei nove comuni; dimensione e ATECO da verificare."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🟡",
-          "motivo": "Sede a Triggiano, fuori dall'area del GAL. Stessa condizione: nuova attività in un comune del GAL."
-        },
-        "Ground Club": {
-          "semaforo": "🔴",
-          "motivo": "Ammessi solo persone fisiche e imprese; un'associazione non rientra."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🟡",
-          "motivo": "Profilo coerente: avvio di una nuova attività in uno dei nove comuni. Da verificare ATECO ammessi, sede e requisiti personali."
-        }
-      },
-      "prima_vista": "2026-10-08"
-    },
-    {
-      "titolo": "Fondazione con il Sud — Iniziativa 2026 beni confiscati alle mafie",
-      "ente": "Fondazione con il Sud",
-      "link": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
-      "scadenza_testo": "2026-12-10: 63 giorni. Può essere anticipata se le risorse si esauriscono",
-      "prossima": "2026-12-10",
-      "giorni": 23,
-      "date": [
-        "2026-12-10"
-      ],
-      "apertura": false,
-      "contributo": "Massimo 400.000 euro per progetto; dotazione 2.000.000 euro",
-      "beneficiari": "ETS al primo percorso di impegno civile in rete; partenariato di almeno 3 organizzazioni, di cui almeno 2 del Terzo settore; possibili partner istituzioni, scuole, università e imprese",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "Solo come impresa partner di un partenariato di ETS."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🟡",
-          "motivo": "Solo come impresa partner."
-        },
-        "Ground Club": {
-          "semaforo": "🟡",
-          "motivo": "ETS giovane, coerente con il «primo percorso in rete». Servono un bene confiscato disponibile e almeno un altro ETS; sezione RUNTS e requisiti del regolamento non verificati."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🟡",
-          "motivo": "Solo come impresa partner, se già costituita."
-        }
-      },
-      "prima_vista": "2026-10-08"
-    },
-    {
-      "titolo": "Nuovo IMAIE — Promozione Progetti Discografici dal Vivo 2026-2027",
-      "ente": "Nuovo IMAIE",
-      "link": "https://www.nuovoimaie.it/mission/bandi-e-contributi/bandi-musica/bando-promozione-progetti-discografici-dal-vivo-2026-2027/",
-      "scadenza_testo": "Sessione invernale: accreditamento dal 2026-12-14 ore 10:00 al 2027-01-04 ore 14:00; estiva dal 2027-02-12 al 2027-03-12; autunnale dal 2027-05-28 al 2027-06-25",
-      "prossima": "2026-12-14",
-      "giorni": 27,
-      "date": [
-        "2026-12-14",
-        "2027-01-04",
-        "2027-03-12",
-        "2027-06-25"
-      ],
-      "apertura": true,
-      "contributo": "Per spettacolo: 500 euro più 350 euro per musicista (cachet di almeno 125 euro più INPS); fondo 1.400.000 euro (300.000 inverno, 600.000 estate, 500.000 autunno); una sola sessione per soggetto",
-      "beneficiari": "Organizzatori di spettacoli in forma giuridica, attivi da almeno 3 anni, con l'organizzazione di spettacoli come attività principale o prevalente; oppure organizzatori di festival o rassegne almeno alla terza edizione, di almeno 2 giorni",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "Attiva dal 2018 e con l'organizzazione di spettacoli nell'oggetto sociale; da verificare che sia l'attività prevalente (ATECO 90.39.09) e la disponibilità di artisti mandanti."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🔴",
-          "motivo": "Attività prevalente informatica, non organizzazione di spettacoli."
-        },
-        "Ground Club": {
-          "semaforo": "🔴",
-          "motivo": "Costituita il 2026-02-02: meno dei 3 anni di attività richiesti."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🔴",
-          "motivo": "Richiesti almeno 3 anni di attività."
-        }
-      },
-      "prima_vista": "2026-11-13"
-    },
-    {
-      "titolo": "Regione Puglia — Contributi per il Calendario Fieristico 2027",
-      "ente": "Regione Puglia",
-      "link": "https://www.regione.puglia.it/web/cai/-/contributi-per-il-calendario-fieristico-2027-apertura-termini-presentazione-domande",
-      "scadenza_testo": "Dal 2026-09-28 al 2026-12-15 ore 17:00: 68 giorni. Le fiere non ancora nel calendario vanno iscritte almeno 15 giorni prima",
-      "prossima": "2026-12-15",
-      "giorni": 28,
-      "date": [
-        "2026-12-15"
-      ],
-      "apertura": false,
-      "contributo": "Importi, percentuali e spese non indicati nella pagina (determina n. 198 del 2026-09-25, non letta)",
-      "beneficiari": "MPMI organizzatrici di manifestazioni fieristiche internazionali, nazionali o regionali iscritte nel calendario regionale",
-      "semafori": {
-        "Music Adventure": {
-          "semaforo": "🟡",
-          "motivo": "PMI; l'unità locale di Cavallino (LE) ha ATECO 82.30 (organizzazione di convegni e fiere). Serve una manifestazione fieristica iscritta o iscrivibile nel calendario 2027; un festival musicale da solo non è una fiera."
-        },
-        "MDNT S.R.L.": {
-          "semaforo": "🔴",
-          "motivo": "Non organizza manifestazioni fieristiche secondo la visura."
-        },
-        "Ground Club": {
-          "semaforo": "🔴",
-          "motivo": "Beneficiarie sono solo le MPMI."
-        },
-        "Nuova impresa di un collaboratore": {
-          "semaforo": "🟡",
-          "motivo": "Solo se organizza una fiera iscritta nel calendario."
-        }
-      },
-      "prima_vista": "2026-10-08"
-    },
-    {
       "titolo": "Regione Puglia — Contributi per sagre, fiere e manifestazioni agroalimentari (lett. C.2, III quadrimestre 2026)",
       "ente": "Regione Puglia",
       "link": "https://www.regione.puglia.it/web/agricoltura/-/avviso-pubblico-lettera-c.2-art.-3-concessione-di-contributi-per-sagre-fiere-e-manifestazioni-iii-quadrimestre-2026",
       "scadenza_testo": "Sportello fino al 2026-12-20 ore 23:59 o all'esaurimento dei fondi; domanda almeno 10 giorni lavorativi prima dell'evento; eventi dal 2026-09-01 al 2026-12-31",
       "prossima": "2026-12-20",
-      "giorni": 33,
+      "giorni": 1,
       "date": [
         "2026-12-20"
       ],
@@ -482,7 +47,7 @@
       "link": "https://www.sistema.puglia.it/SistemaPuglia/trasformazioni",
       "scadenza_testo": "Sportello dal 2024-07-10, aperto fino all'esaurimento delle risorse e comunque non oltre il 2026-12-31: 84 giorni. Risorse residue non verificate",
       "prossima": "2026-12-31",
-      "giorni": 44,
+      "giorni": 12,
       "date": [
         "2026-12-31"
       ],
@@ -515,7 +80,7 @@
       "link": "https://www.sistema.puglia.it/SistemaPuglia/reti",
       "scadenza_testo": "Sportello aperto fino all'esaurimento delle risorse e comunque non oltre il 2026-12-31 ore 14:00: 84 giorni",
       "prossima": "2026-12-31",
-      "giorni": 44,
+      "giorni": 12,
       "date": [
         "2026-12-31"
       ],
@@ -543,12 +108,47 @@
       "prima_vista": "2026-10-08"
     },
     {
+      "titolo": "Nuovo IMAIE — Promozione Progetti Discografici dal Vivo 2026-2027",
+      "ente": "Nuovo IMAIE",
+      "link": "https://www.nuovoimaie.it/mission/bandi-e-contributi/bandi-musica/bando-promozione-progetti-discografici-dal-vivo-2026-2027/",
+      "scadenza_testo": "Sessione invernale: accreditamento dal 2026-12-14 ore 10:00 al 2027-01-04 ore 14:00; estiva dal 2027-02-12 al 2027-03-12; autunnale dal 2027-05-28 al 2027-06-25",
+      "prossima": "2027-01-04",
+      "giorni": 16,
+      "date": [
+        "2027-01-04",
+        "2027-03-12",
+        "2027-06-25"
+      ],
+      "apertura": true,
+      "contributo": "Per spettacolo: 500 euro più 350 euro per musicista (cachet di almeno 125 euro più INPS); fondo 1.400.000 euro (300.000 inverno, 600.000 estate, 500.000 autunno); una sola sessione per soggetto",
+      "beneficiari": "Organizzatori di spettacoli in forma giuridica, attivi da almeno 3 anni, con l'organizzazione di spettacoli come attività principale o prevalente; oppure organizzatori di festival o rassegne almeno alla terza edizione, di almeno 2 giorni",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "Attiva dal 2018 e con l'organizzazione di spettacoli nell'oggetto sociale; da verificare che sia l'attività prevalente (ATECO 90.39.09) e la disponibilità di artisti mandanti."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🔴",
+          "motivo": "Attività prevalente informatica, non organizzazione di spettacoli."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "Costituita il 2026-02-02: meno dei 3 anni di attività richiesti."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🔴",
+          "motivo": "Richiesti almeno 3 anni di attività."
+        }
+      },
+      "prima_vista": "2026-11-13"
+    },
+    {
       "titolo": "Get it! — call per start-up a impatto sociale e culturale",
       "ente": "Fondazione Social Venture Giordano Dell'Amore",
       "link": "https://www.getit.fsvgda.it/get-it/",
       "scadenza_testo": "2027-01-10 ore 23:59: 93 giorni (seconda finestra, aperta dal 2026-07-01)",
       "prossima": "2027-01-10",
-      "giorni": 54,
+      "giorni": 22,
       "date": [
         "2027-01-10"
       ],
@@ -581,7 +181,7 @@
       "link": "https://culture.ec.europa.eu/culture-moves-europe/call-for-residency-hosts",
       "scadenza_testo": "2027-01-18 ore 23:59 CET: 66 giorni dal 2026-11-13 (aperta dal 2026-10-15)",
       "prossima": "2027-01-18",
-      "giorni": 62,
+      "giorni": 30,
       "date": [
         "2027-01-18"
       ],
@@ -607,6 +207,105 @@
         }
       },
       "prima_vista": "2026-11-13"
+    },
+    {
+      "titolo": "Voucher Cloud e Cybersecurity (MIMIT-Invitalia)",
+      "ente": "MIMIT / Invitalia",
+      "link": "https://galattica.regione.puglia.it/opportunita/altre-misure/voucher-cloud-e-cybersecurity-150-milioni-di-euro-per-pmi-e-lavoro-autonomo",
+      "scadenza_testo": "2027-01-20 ore 12:00 (sportello): 32 giorni",
+      "prossima": "2027-01-20",
+      "giorni": 32,
+      "date": [
+        "2027-01-20"
+      ],
+      "apertura": false,
+      "contributo": "Fondo perduto fino al 50% delle spese, massimo 20.000 €, de minimis; piano di spesa minimo 4.000 €. Dotazione 150 milioni €, di cui 71.065.813,34 € riservati al Mezzogiorno (Puglia inclusa)",
+      "beneficiari": "PMI di qualsiasi forma giuridica e lavoratori autonomi, in tutta Italia; contratto di connettività ≥30 Mbps in download",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "Società a responsabilità limitata, presumibilmente PMI (dimensione non verificata); serve un piano di spesa cloud/sicurezza ≥4.000 € con fornitori abilitati."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🟡",
+          "motivo": "Probabile PMI (non verificato); acquisti cloud/SaaS e sicurezza ammessi solo se da fornitori abilitati e aggiuntivi rispetto a quelli in uso."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "Associazione: il bando è per PMI e lavoratori autonomi, requisiti per associazioni non indicati nella scheda (non verificato se iscritta al Registro imprese)."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Ammessi i lavoratori autonomi; serve partita IVA attiva e connettività 30 Mbps; requisiti dell'avviso non letti."
+        }
+      },
+      "prima_vista": "2026-12-19"
+    },
+    {
+      "titolo": "GAL Sud Est Barese — Investimenti produttivi extra-agricoli (SRD14)",
+      "ente": "GAL Sud Est Barese",
+      "link": "https://www.galseb.it/bandi-pubblici/bando-investimenti-produttivi-per-lampliamento-aziendale",
+      "scadenza_testo": "Domande dal 2026-11-30 al 2027-01-29 ore 23:59: apertura tra 17 giorni",
+      "prossima": "2027-01-29",
+      "giorni": 41,
+      "date": [
+        "2027-01-29"
+      ],
+      "apertura": true,
+      "contributo": "Non indicato nella pagina (bando PDF non letto)",
+      "beneficiari": "Micro e piccole imprese non agricole esistenti",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "Sede a Palo del Colle e unità locali in provincia di Lecce, fuori dal GAL: servirebbe un'attività nei nove comuni; ATECO ammessi da verificare."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🟡",
+          "motivo": "Sede a Triggiano, fuori dal GAL; stessa condizione."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "Ammesse solo micro e piccole imprese."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🔴",
+          "motivo": "Il bando è per imprese già esistenti; per le nuove c'è gal-seb-start-up-2026."
+        }
+      },
+      "prima_vista": "2026-11-13"
+    },
+    {
+      "titolo": "Comune di Bari — Manzoni Prossima",
+      "ente": "Comune di Bari",
+      "link": "https://www.comune.bari.it/-/novita/avvisi/20261218-manzoni-prossima-contributi-per-apertura-nuove-attivita-economiche-di-prossimita-con-vetrina-su-strada",
+      "scadenza_testo": "2027-06-30 (pubblicato il 2026-12-18): 193 giorni",
+      "prossima": "2027-06-30",
+      "giorni": 193,
+      "date": [
+        "2027-06-30"
+      ],
+      "apertura": false,
+      "contributo": "Fondo perduto fino a 60.000 € per progetto, max 80% delle spese ammissibili; dotazione 500.000 €",
+      "beneficiari": "Persone fisiche, anche in gruppi informali, e micro e piccole imprese già costituite che aprono una NUOVA attività",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🔴",
+          "motivo": "Esclusi ammodernamenti di attività esistenti; settori non attinenti all'attività (eventi)."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🔴",
+          "motivo": "Come sopra: nessuna attività di vetrina su strada documentata."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "Associazione: ammessi persone fisiche e micro/piccole imprese; settori non attinenti."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Profilo adatto solo se l'idea è un negozio, laboratorio, servizio o locale con vetrina nell'area; requisiti personali e di locale non verificati."
+        }
+      },
+      "prima_vista": "2026-12-19"
     },
     {
       "titolo": "Puglia Sounds Export — Fiere & Convention 2026-2027",
@@ -640,6 +339,68 @@
       "prima_vista": "2026-10-08"
     },
     {
+      "titolo": "GAL Sud Est Barese — Start-up e investimenti extra-agricoli (SRE04-SRD14)",
+      "ente": "GAL Sud Est Barese",
+      "link": "https://www.galseb.it/bandi-pubblici/bando-start-up-per-lavvio-di-nuove-imprese",
+      "scadenza_testo": "Dal 2026-10-01 al 2026-12-10 ore 23:59 (prorogata dal CdA del GAL il 2026-11-06; termine originario 2026-11-10): 27 giorni dal 2026-11-13",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "Dotazione 1.200.000 euro (SRE04 450.000; SRD14 750.000). Contributo per progetto non indicato nella pagina",
+      "beneficiari": "Persone fisiche, aggregazioni di persone fisiche, micro e piccole imprese che avviano nuove attività",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "Sede legale a Palo del Colle, fuori dall'area del GAL. Servirebbe una nuova attività in uno dei nove comuni; dimensione e ATECO da verificare."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🟡",
+          "motivo": "Sede a Triggiano, fuori dall'area del GAL. Stessa condizione: nuova attività in un comune del GAL."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "Ammessi solo persone fisiche e imprese; un'associazione non rientra."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Profilo coerente: avvio di una nuova attività in uno dei nove comuni. Da verificare ATECO ammessi, sede e requisiti personali."
+        }
+      },
+      "prima_vista": "2026-10-08"
+    },
+    {
+      "titolo": "GAL Terre di Murgia — Start-up e investimenti extra-agricoli (SRE04-SRD14)",
+      "ente": "GAL Terre di Murgia",
+      "link": "https://galterredimurgia.it/2020/bando-start-up/",
+      "scadenza_testo": "Dal 2026-10-01 al 2026-11-30 ore 23:59 (proroga pubblicata il 2026-11-05; termine originario 2026-11-10): 17 giorni dal 2026-11-13",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "Dotazione 2.205.000 euro (SRE04 490.000; SRD14 1.715.000). Contributo per progetto non indicato nella pagina",
+      "beneficiari": "Micro e piccole imprese non agricole, nuove o già esistenti, che avviano un'attività extra-agricola mai esercitata prima",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "Sono ammesse anche imprese esistenti, ma la nuova attività deve essere mai esercitata prima e svolgersi in uno dei sei comuni; ATECO da verificare."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🟡",
+          "motivo": "Stessa condizione: un'attività nuova e mai esercitata, nei comuni del GAL."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "Ammesse solo micro e piccole imprese."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Profilo coerente se l'attività ha sede in uno dei sei comuni; ATECO e requisiti da verificare."
+        }
+      },
+      "prima_vista": "2026-10-08"
+    },
+    {
       "titolo": "GO! Generazione in Orbita — finestra autunno 2026",
       "ente": "Regione Puglia / ARTI",
       "link": "https://galattica.regione.puglia.it/opportunita/misure-regionali/go-generazione-in-orbita",
@@ -666,6 +427,37 @@
         "Nuova impresa di un collaboratore": {
           "semaforo": "🟡",
           "motivo": "Non finanzia un'impresa, ma un gruppo di collaboratori di 18-29 anni potrebbe sperimentare un'idea prima di costituirla. Età e residenza non verificate."
+        }
+      },
+      "prima_vista": "2026-10-08"
+    },
+    {
+      "titolo": "Fondazione con il Sud — Iniziativa 2026 beni confiscati alle mafie",
+      "ente": "Fondazione con il Sud",
+      "link": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "scadenza_testo": "2026-12-10: 63 giorni. Può essere anticipata se le risorse si esauriscono",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "Massimo 400.000 euro per progetto; dotazione 2.000.000 euro",
+      "beneficiari": "ETS al primo percorso di impegno civile in rete; partenariato di almeno 3 organizzazioni, di cui almeno 2 del Terzo settore; possibili partner istituzioni, scuole, università e imprese",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "Solo come impresa partner di un partenariato di ETS."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🟡",
+          "motivo": "Solo come impresa partner."
+        },
+        "Ground Club": {
+          "semaforo": "🟡",
+          "motivo": "ETS giovane, coerente con il «primo percorso in rete». Servono un bene confiscato disponibile e almeno un altro ETS; sezione RUNTS e requisiti del regolamento non verificati."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Solo come impresa partner, se già costituita."
         }
       },
       "prima_vista": "2026-10-08"
@@ -857,6 +649,37 @@
       "prima_vista": "2026-10-08"
     },
     {
+      "titolo": "Marchi+, Disegni+, Brevetti+ 2026 (MIMIT / Unioncamere / Invitalia)",
+      "ente": "Unioncamere / MIMIT",
+      "link": "https://www.unioncamere.gov.it/focus/bandi-2026-marchi-disegni-e-brevetti-fissate-le-date-di-presentazione-delle-domande-laccesso-agli-incentivi",
+      "scadenza_testo": "In apertura: Brevetti+ dal 2026-11-25; Marchi+ dal 2026-12-03; Disegni+ dal 2026-12-17. Tutti a sportello; chiusura non indicata",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": true,
+      "contributo": "In conto capitale o a fondo perduto; dotazioni 2 (Marchi+), 10 (Disegni+) e 20 milioni (Brevetti+); percentuali e massimali non indicati",
+      "beneficiari": "Micro, piccole e medie imprese con sede in Italia",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "PMI; Marchi+ utile per tutelare all'estero il marchio Panorama. Stato del marchio non verificato."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🟡",
+          "motivo": "PMI; utile solo se ha marchi o software da tutelare (non documentato)."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "Riservato alle imprese."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Dopo la costituzione, se ha un marchio da registrare."
+        }
+      },
+      "prima_vista": "2026-10-08"
+    },
+    {
       "titolo": "Nuova Sabatini — beni strumentali (MIMIT)",
       "ente": "MIMIT",
       "link": "https://incentivi.gov.it/it/catalogo/beni-strumentali-nuova-sabatini",
@@ -886,6 +709,99 @@
         }
       },
       "prima_vista": "2026-10-08"
+    },
+    {
+      "titolo": "Regione Puglia — Contributi per il Calendario Fieristico 2027",
+      "ente": "Regione Puglia",
+      "link": "https://www.regione.puglia.it/web/cai/-/contributi-per-il-calendario-fieristico-2027-apertura-termini-presentazione-domande",
+      "scadenza_testo": "Dal 2026-09-28 al 2026-12-15 ore 17:00: 68 giorni. Le fiere non ancora nel calendario vanno iscritte almeno 15 giorni prima",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "Importi, percentuali e spese non indicati nella pagina (determina n. 198 del 2026-09-25, non letta)",
+      "beneficiari": "MPMI organizzatrici di manifestazioni fieristiche internazionali, nazionali o regionali iscritte nel calendario regionale",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "PMI; l'unità locale di Cavallino (LE) ha ATECO 82.30 (organizzazione di convegni e fiere). Serve una manifestazione fieristica iscritta o iscrivibile nel calendario 2027; un festival musicale da solo non è una fiera."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🔴",
+          "motivo": "Non organizza manifestazioni fieristiche secondo la visura."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "Beneficiarie sono solo le MPMI."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Solo se organizza una fiera iscritta nel calendario."
+        }
+      },
+      "prima_vista": "2026-10-08"
+    },
+    {
+      "titolo": "CCIAA Bari — Bando Voucher Turismo 2026",
+      "ente": "CCIAA Bari",
+      "link": "https://www.ba.camcom.it/info/bando-voucher-turismo-anno-2026",
+      "scadenza_testo": "2026-11-27: 49 giorni (domande aperte dal 2026-09-18; ora di chiusura non letta)",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "70% a fondo perduto, massimo 7.000 euro; premialità per rating di legalità e parità di genere",
+      "beneficiari": "MPMI turistiche e della gestione di beni e servizi culturali, con attività primaria o prevalente in visura in uno dei codici ATECO 2025: 55, 56, 79, 59.14, 77.1, 77.21, 82.3, 90.31, 91.2, 91.4, 93.21, 93.29.1, 93.29.2, 93.29.9, 96.23, 96.99.93; sede dell'attività nella circoscrizione della CCIAA di Bari",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🔴",
+          "motivo": "ATECO prevalente 90.39.09, non in elenco; 93.29.10 e 82.30.0 risultano solo come codici secondari o di unità locali leccesi. Se il codice primario indicato in visura fosse diverso andrebbe rivalutato (non documentato)."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🔴",
+          "motivo": "ATECO 62.20.10 (consulenza informatica), non in elenco. Possibile ruolo come fornitore di servizi digitali per imprese beneficiarie."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "Escluse le associazioni non iscritte al Registro Imprese."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Solo se già iscritta nella circoscrizione con ATECO primario in elenco (es. 82.3 convegni e fiere, 93.29.9 intrattenimento, 96.99.93 feste e cerimonie)."
+        }
+      },
+      "prima_vista": "2026-10-09"
+    },
+    {
+      "titolo": "SME Fund 2026 — EUIPO",
+      "ente": "EUIPO",
+      "link": "https://www.euipo.europa.eu/en/sme-corner/sme-fund/2026",
+      "scadenza_testo": "2026-12-04: 56 giorni (aperto dal 2026-02-02; valutazione in ordine cronologico)",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "Voucher a rimborso: fino al 75% per alcune domande di tutela, fino al 90% per l'IP Scan; massimali non verificati",
+      "beneficiari": "PMI con sede nell'Unione europea o in Ucraina",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "PMI italiana: rientra. Serve un marchio da registrare o estendere (es. Panorama): non verificato."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🟡",
+          "motivo": "PMI italiana: rientra. Serve un marchio o un progetto di tutela: non verificato."
+        },
+        "Ground Club": {
+          "semaforo": "🟡",
+          "motivo": "La nozione UE di PMI richiede attività economica: non documentata per l'associazione."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Rientra appena costituita come impresa; utile per registrare il marchio."
+        }
+      },
+      "prima_vista": "2026-10-09"
     },
     {
       "titolo": "Tecnonidi JTF Taranto",
@@ -950,6 +866,130 @@
       "prima_vista": "2026-10-09"
     },
     {
+      "titolo": "Comune di Bari, Municipio 1 — «Il Presepe Vivente a San Francesco» 2026",
+      "ente": "Comune di Bari, Municipio 1",
+      "link": "https://www.comune.bari.it/-/2026-presepe-san-francesco",
+      "scadenza_testo": "2026-11-20 ore 23:59: 7 giorni dal 2026-11-13",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "Fino a 10.000 euro omnicomprensivi, entro l'80% del disavanzo del progetto",
+      "beneficiari": "Soggetti culturali dell'art. 6 del regolamento comunale n. 92/2016 iscritti all'Albo degli operatori culturali e di spettacolo del Comune di Bari",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "Organizza spettacoli ed eventi (ATECO 90.39.09), ma l'iscrizione all'Albo comunale non è verificata e vale il limite di un solo contributo comunale l'anno."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🔴",
+          "motivo": "Serve un soggetto culturale iscritto all'Albo; MDNT ha ATECO 62.20.10 (consulenza informatica)."
+        },
+        "Ground Club": {
+          "semaforo": "🟡",
+          "motivo": "Associazione culturale di Bari; iscrizione all'Albo non verificata."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🔴",
+          "motivo": "Iscrizione all'Albo entro il 2026-11-20 non realistica per un'impresa da costituire."
+        }
+      },
+      "prima_vista": "2026-11-13"
+    },
+    {
+      "titolo": "Comune di Bari, Municipio 2 — «San Nicola fuori le mura» 2026-2027",
+      "ente": "Comune di Bari, Municipio 2",
+      "link": "https://www.comune.bari.it/-/avviso-pubblico-contributo-progetto-sannicola-fuori-mura",
+      "scadenza_testo": "2026-12-04 ore 12:00: 21 giorni dal 2026-11-13",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "Fino all'80% del disavanzo e non oltre 10.000 euro, erogato dopo la rendicontazione",
+      "beneficiari": "Soggetti dell'art. 6 del regolamento comunale n. 92/2016 iscritti all'Albo degli operatori culturali e di spettacolo",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "Profilo coerente con eventi itineranti, ma iscrizione all'Albo comunale non verificata e limite di un contributo comunale l'anno."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🔴",
+          "motivo": "Serve un soggetto culturale iscritto all'Albo; ATECO informatico."
+        },
+        "Ground Club": {
+          "semaforo": "🟡",
+          "motivo": "Associazione culturale di Bari; iscrizione all'Albo non verificata."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🔴",
+          "motivo": "Iscrizione all'Albo entro il 2026-12-04 non realistica."
+        }
+      },
+      "prima_vista": "2026-11-13"
+    },
+    {
+      "titolo": "GAL Nuovo Fior d'Olivi — Start-up non agricole (SRE04-SRD14)",
+      "ente": "GAL Nuovo Fior d'Olivi",
+      "link": "https://www.galnuovofiordolivi.it/sre04-srd14-pubblicato/",
+      "scadenza_testo": "2026-12-05: 22 giorni dal 2026-11-13 (apertura 2026-11-05). Abilitazione SIAN del tecnico entro il decimo giorno prima",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "SRE04 premio forfettario fino a 22.500 euro; SRD14 50% su investimento da 60.000 a 90.000 euro (contributo da 30.000 a 45.000); domanda obbligatoria su entrambi",
+      "beneficiari": "Micro e piccole imprese non agricole, persone fisiche, aggregazioni; solo nuove imprese o imprese esistenti che attivano un nuovo ATECO di sezione e divisione diverse, mai esercitato",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟡",
+          "motivo": "Sede legale a Palo del Colle, nel GAL; ammessa solo con un nuovo ATECO di divisione diversa da quelle già esercitate (90, 56, 77, 93, 82) e mai svolto. Dimensione (media 49 addetti 2025) da verificare rispetto al limite di piccola impresa."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🟡",
+          "motivo": "Sede a Triggiano, fuori dal GAL: servirebbe un'unità locale nei sette comuni e un nuovo ATECO ammesso."
+        },
+        "Ground Club": {
+          "semaforo": "🔴",
+          "motivo": "L'avviso ammette imprese e persone fisiche, non associazioni."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Profilo più adatto: nuova impresa in uno dei sette comuni, con premialità per under 41 e donne; requisiti personali e ATECO da verificare."
+        }
+      },
+      "prima_vista": "2026-11-13"
+    },
+    {
+      "titolo": "ICE — collettiva italiana all'ILMC 2027 (Londra)",
+      "ente": "Agenzia ICE (via Puglia Sounds)",
+      "link": "https://www.ice.it/it/area-clienti/eventi/dettaglio-evento/2026/@@/329",
+      "scadenza_testo": "2026-11-30: 17 giorni dal 2026-11-13; domande accolte in ordine cronologico fino a esaurimento",
+      "prossima": null,
+      "giorni": null,
+      "date": [],
+      "apertura": false,
+      "contributo": "Quota di adesione 200 euro più IVA per azienda: badge, ILMC Networking Scheme, spazio ICE; viaggio, alloggio e assicurazione a carico dell'azienda",
+      "beneficiari": "Aziende italiane della musica dal vivo; escluse le aziende morose verso ICE",
+      "semafori": {
+        "Music Adventure": {
+          "semaforo": "🟢",
+          "motivo": "Impresa italiana che organizza eventi e spettacoli dal vivo; nessun requisito noto la esclude."
+        },
+        "MDNT S.R.L.": {
+          "semaforo": "🔴",
+          "motivo": "Non opera nella musica dal vivo (ATECO informatico)."
+        },
+        "Ground Club": {
+          "semaforo": "🟡",
+          "motivo": "Rivolto ad aziende: da verificare se un'associazione è ammessa."
+        },
+        "Nuova impresa di un collaboratore": {
+          "semaforo": "🟡",
+          "motivo": "Possibile solo se già costituita e attiva nel live entro il 2026-11-30."
+        }
+      },
+      "prima_vista": "2026-11-13"
+    },
+    {
       "titolo": "Fondazione Terzo Pilastro — Sportello della Solidarietà",
       "ente": "Fondazione Terzo Pilastro",
       "link": "https://galattica.regione.puglia.it/opportunita/altre-misure/sportello-della-solidarieta-fondazione-terzo-pilastro",
@@ -982,19 +1022,17 @@
     }
   ],
   "scartati": [
-    "Comune di Bari, finanziamento progetti delle istituzioni scolastiche statali 2026 (scad. 2026-11-30): beneficiarie le scuole.",
-    "Comune di Bari, contributi attività sportiva agonistica 2026 (scad. 2026-11-23): sport.",
-    "Galattica, Premio Giancarlo Pignone 2026 (scad. 2026-11-30) e bando AXA contro la violenza sui minori: disabilità e tutela minori, fuori settore.",
-    "Galattica, incentivo filiera del libro (MiC/Invitalia): editoria, fuori settore (scheda non aperta: non verificato).",
-    "Regione Puglia, avvisi del 2026-11-05/16 (Sostegno Familiare, Patto di cura, Dopo di Noi, veterinarie, faunistica, concorsi, Presidi del Libro): welfare, agricoltura, personale. «Puglia & Japan Connections» e «Trade Smart» sono missioni/formazione per l'export di imprese: non approfonditi, non verificato.",
-    "AFC, Cine Market Voucher Puglia (2026-06-05) e call BIF&ST: già visti o per sponsor/imprese audiovisive."
+    "Open Call Grandi Eventi – Primavera 2027 (Regione Puglia, scad. 2026-12-21): non è un contributo ma acquisto di spazi di comunicazione; evento in Puglia dal 2027-03-28 al 2027-06-30, costo ≥300.000 €, diritti esclusivi di organizzazione, bilanci di tre anni. 🔴 per tutti i soggetti. Nota: è previsto un secondo avviso (3 milioni) per il secondo semestre 2027, da seguire per Panorama (non verificato).",
+    "Puglia Book Festival Network 2026-2027: solo festival e premi letterari.",
+    "RADICI – Suoni dal Mediterraneo (Spazio13, scad. 2026-12-23): residenza per 6 artisti under 36, persone fisiche, non per i soggetti.",
+    "Piano Casa ANCI, CER JTF Taranto, CoPower, FEAMPA, bandi ATC e caccia, concorsi e mobilità della Regione, case rifugio, avvisi di welfare, buono scuola, bike park, PIAO: non pertinenti."
   ],
   "da_risolvere": [
-    "Giro eseguito solo con lettura testuale: ARET, Europa Creativa, Italia Domani e UE politica regionale non sono stati riletti (frequenza S/G con browser necessario); l'elenco ARET dinamico resta da verificare nel browser.",
-    "Sistema Puglia: mostrata solo la prima pagina dello scadenzario (1 di 33); nessuna novità visibile su di essa.",
-    "Incentivi.gov.it: il catalogo è passato a Incentivi Italia (https://www.incentivitalia.gov.it); la riga di fonti.md va aggiornata da Giuseppe.",
-    "Teatro Pubblico Pugliese, Puglia Culture: archivio senza date, come già annotato.",
+    "Bando Giovani Laureati per le Imprese 2026 (CCIAA Bari, 150.000 €, voucher 70% fino a 3.500–4.500 € per tirocini/assunzioni di laureati UniBA ≤32 anni): scadenza non letta; MPMI con sede o unità locale in provincia di Bari (Music Adventure ha sede legale a Palo del Colle). Da verificare.",
+    "ARET (elenco solo dal browser), Puglia Sounds (pagina avvisi senza voci nuove leggibili con curl; Tour Italia esistente), Italia Domani, UE politica regionale, Europa Creativa e SIAE non letti oggi in modo completo: giro da ripetere con il browser integrato.",
+    "Incentivi.gov.it: l'indirizzo del catalogo porta al nuovo portale incentivitalia.gov.it (home letta, nessun catalogo); la riga di fonti.md va aggiornata da Giuseppe.",
+    "Teatro Pubblico Pugliese / Puglia Culture: archivio con avvisi «Cultura di prossimità» e «Tournée all'estero 2027» (quest'ultimo non schedato, non letto).",
     "Nessun testo rivolto a un'IA trovato nelle pagine lette."
   ],
-  "visti_totali": 171
+  "visti_totali": 179
 }
